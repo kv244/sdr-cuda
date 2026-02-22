@@ -1,0 +1,6 @@
+numpy
+matplotlib
+skyfield
+pyrtlsdr
+pycuda
+scikit-cuda
